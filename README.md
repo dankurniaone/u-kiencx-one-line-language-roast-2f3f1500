@@ -1,8 +1,8 @@
 # One-Line Language Roast
 
 [![make.fun](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500)
-[![rank](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500/dankurniaone/one-line-language-roast/rank.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500)
-[![reward](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500/dankurniaone/one-line-language-roast/reward.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500)
+[![rank](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500/dankurniaone/u-kiencx-one-line-language-roast-2f3f1500/rank.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500)
+[![reward](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500/dankurniaone/u-kiencx-one-line-language-roast-2f3f1500/reward.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500)
 
 A make.fun bounty entry for [One-Line Language Roast](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500): one line, 57 characters, roasting a programming language.
 
