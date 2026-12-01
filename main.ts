@@ -1,9 +1,12 @@
-// One-Line Language Roast — a single PHP roast, delivered verbatim.
+// One-Line Language Roast — a single C++ roast, delivered verbatim.
+// Beat one: one missing semicolon, 412 lines of compiler error.
+// Beat two: the compiler found the typo on line 3, then spent 409 lines
+// explaining why it was my fault. The machine does the blaming.
 // The program does one thing: write ROAST to /output/entry.txt.
 // No network, no input files, no secrets, nothing read from anywhere.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
-const ROAST = "PHP thinks '0e12345' == '0', so it logged me in as admin.";
+const ROAST = "One missing semicolon, 412 lines of C++ error. The compiler found the typo on line 3 and spent 409 lines explaining why it was my fault.";
 
 // The gate wants UTF-8 text of 1 to 160 characters, not only whitespace.
 // Check the line before writing it, so a bad line fails here, not on the server.
